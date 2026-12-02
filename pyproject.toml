@@ -1,0 +1,11 @@
+[project]
+name = "permtrace"
+version = "0.1.0"
+description = "permission debugging bot"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "discord-py>=2.7.1",
+    "google-genai>=3.6.1",
+    "python-dotenv>=1.2.4",
+]
