@@ -144,21 +144,6 @@ Permission reports are ephemeral in Discord, but the problem description, member
 
 The AI can make mistakes. Verify recommendations before changing server permissions. Advanced cases such as AutoMod, private thread membership, message-specific reaction behavior and moderation hierarchy may need manual investigation. API availability, quotas and pricing may change.
 
-## GitHub checklist
-
-Add the following to `.gitignore`:
-
-```gitignore
-.env
-.env.*
-!.env.example
-.venv/
-__pycache__/
-*.pyc
-```
-
-Commit `bot.py`, `pyproject.toml`, `uv.lock`, `README.md`, `.gitignore`, and an optional `.env.example` containing placeholders only. Never publish tokens or API keys. If a secret has already been committed, revoke or rotate it immediately; ignoring the file does not remove it from Git history.
-
 ## Resources
 
 - [Discord Developer Portal](https://discord.com/developers/applications)
