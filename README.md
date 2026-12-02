@@ -60,8 +60,8 @@ Restart your terminal if necessary, then check `uv --version`.
 Copy the repository URL from GitHub's **Code** menu and replace the placeholder below:
 
 ```bash
-git clone <repository-url>
-cd <repository-folder>
+git clone https://github.com/soloXhunter333/permtrace.git
+cd permtrace
 uv sync
 ```
 
